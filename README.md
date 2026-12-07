@@ -2,7 +2,12 @@
 
 The React interface for **Sourcebeam**, a citation-first, multimodal AI workspace. It provides private account access, saved conversations, a reusable PDF knowledge base, private image attachments, streamed Markdown answers, and an evidence drawer with page citations and semantic match scores.
 
-The FastAPI + pgvector backend lives in the sibling `py` directory. Its README contains the architecture, security model, API documentation, and full local setup.
+The FastAPI + pgvector backend lives in [arsalantahir0553/sourcebeam-backend](https://github.com/arsalantahir0553/sourcebeam-backend). Its README covers the architecture, security model, evals (retrieval, OWASP LLM security, anti-sycophancy), cost monitoring, memory and full local setup.
+
+Also in this client:
+
+- **Memory and usage** panel: turn long-term memory on or off, see and delete what is remembered, and see today's AI spend against the daily budget plus a 30-day breakdown.
+- Answers never load images, so a prompt injection can't leak conversation data through an image URL; links open only when clicked.
 
 ## Run locally
 
